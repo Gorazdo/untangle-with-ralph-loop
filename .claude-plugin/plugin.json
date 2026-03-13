@@ -1,0 +1,8 @@
+{
+  "name": "untangle-with-ralph-loop",
+  "description": "Iterative cognitive complexity reducer and test coverage generator for TypeScript/JavaScript. Calibrates to your refactoring style, then autonomously scans, covers, and untangles functions — learning from each iteration.",
+  "version": "3.0.0",
+  "author": {
+    "name": "gorazdo"
+  }
+}
